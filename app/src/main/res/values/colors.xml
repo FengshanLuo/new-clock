@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2016 The Android Open Source Project
+    modified
+    SPDX-License-Identifier: Apache-2.0 AND GPL-3.0-only
+-->
+
+<resources>
+    <!-- Material colors -->
+    <color name="md_theme_primary">#00668B</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#C1E8FF</color>
+    <color name="md_theme_onPrimaryContainer">#001E2C</color>
+    <color name="md_theme_inversePrimary">#76D1FF</color>
+    <color name="md_theme_primaryFixed">#C1E8FF</color>
+    <color name="md_theme_primaryFixedDim">#76D1FF</color>
+    <color name="md_theme_onPrimaryFixed">#001E2C</color>
+    <color name="md_theme_onPrimaryFixedVariant">#004C69</color>
+
+    <color name="md_theme_secondary">#4E616C</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#D1E5F4</color>
+    <color name="md_theme_onSecondaryContainer">#091E28</color>
+    <color name="md_theme_secondaryFixed">#D1E5F4</color>
+    <color name="md_theme_secondaryFixedDim">#4E616C</color>
+    <color name="md_theme_onSecondaryFixed">#091E28</color>
+    <color name="md_theme_onSecondaryFixedVariant">#374955</color>
+
+    <color name="md_theme_tertiary">#605A7C</color>
+    <color name="md_theme_onTertiary">#FFFFFF</color>
+    <color name="md_theme_tertiaryContainer">#E6DEFF</color>
+    <color name="md_theme_onTertiaryContainer">#1D1736</color>
+    <color name="md_theme_tertiaryFixed">#E6DEFF</color>
+    <color name="md_theme_tertiaryFixedDim">#CAC1EA</color>
+    <color name="md_theme_onTertiaryFixed">#1D1736</color>
+    <color name="md_theme_onTertiaryFixedVariant">#484264</color>
+
+    <color name="md_theme_error">#B3261E</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+    <color name="md_theme_errorContainer">#F9DEDC</color>
+    <color name="md_theme_onErrorContainer">#410E0B</color>
+    <color name="md_theme_outline">#70777C</color>
+    <color name="md_theme_outlineVariant">#C0C7CD</color>
+    <color name="md_theme_background">#FCFCFF</color>
+    <color name="md_theme_onBackground">#191C1E</color>
+    <color name="md_theme_surface">#EBF1F8</color>
+    <color name="md_theme_onSurface">#191C1E</color>
+    <color name="md_theme_surfaceVariant">#DCE3E9</color>
+    <color name="md_theme_onSurfaceVariant">#40484D</color>
+    <color name="md_theme_inverseSurface">#2E3133</color>
+    <color name="md_theme_inverseOnSurface">#F0F0F3</color>
+    <color name="md_theme_surfaceContainerLowest">#FFFFFF</color>
+    <color name="md_theme_surfaceContainerHighest">#DCE3E9</color>
+
+    <!-- Widget colors -->
+    <color name="analog_widget_background">#E0F3FF</color>
+    <color name="analog_widget_hour_hand_color">#374955</color>
+    <color name="analog_widget_minute_hand_color">#007FAC</color>
+    <color name="analog_widget_second_hand_color">#787296</color>
+    <color name="digital_widget_background_color">#E0F3FF</color>
+    <color name="digital_widget_time_color">#00668B</color>
+    <color name="digital_widget_text_color">#1D1B20</color>
+</resources>
